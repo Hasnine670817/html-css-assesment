@@ -1,0 +1,732 @@
+/*
+======================
+For - Big - Screen
+======================
+*/
+
+
+@media screen and (min-width: 1900px) {}
+
+
+/*
+=======================
+For - Desktop - Screen
+=======================
+*/
+
+@media screen and (min-width: 1400px) and (max-width: 1439px) {
+
+    
+
+
+}
+
+
+/*
+====================================
+For -  Laptop/Mini Desktop - Screen
+====================================
+*/
+
+@media screen and (min-width: 1200px) and (max-width: 1399px) {
+    
+    .container {
+        max-width: 1140px;
+    }
+
+    
+    .arrivals-btn-area button, .btn-shape {
+        font-size: 15px;
+        padding: 20px 30px;
+    }
+   
+	
+}
+
+
+/*
+===============================
+For - Mini - Laptop - Screen
+===============================
+*/
+
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+
+    .container {
+        max-width: 960px;
+    }
+
+
+    /* 
+    ========================
+    header-area
+    ========================
+    */
+
+    .header-area {
+        margin-top: 10px;
+    }
+
+    .logo_a img {
+        max-width: 135px;
+    }
+
+    .header-nav > ul {
+        gap: 40px;
+    }
+
+    .header-nav > ul > li > a {
+        font-size: 15px;
+    }
+
+
+    /* 
+    ========================
+    banner-grid-area
+    ========================
+    */
+
+    .banner-grid-area {
+        padding: 15px 0 30px;
+    }
+
+    .banner__grid {
+        gap: 20px;
+    }
+
+
+
+    /* 
+    ========================
+    logos-area
+    ========================
+    */
+
+    .logos-area {
+        padding: 40px 0 70px;
+    }
+
+    .logos-flex {
+        flex-wrap: wrap;
+        row-gap: 30px;
+        justify-content: center;
+    }
+
+    .logos-flex > a img {
+        max-width: 80%;
+        display: block;
+        margin: 0 auto;
+    }
+
+
+
+
+    /* 
+    ========================
+    new-arrivals-area
+    ========================
+    */
+
+    .arrivals-title h2 {
+        font-size: 40px;
+    }
+
+    .arrivals-title p {
+        margin: 13px auto 35px;
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .arrivals-btn-area {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .arrivals-btn-area button, .btn-shape {
+        font-size: 14px;
+        padding: 14px 20px;
+    }
+
+
+
+    /* cards-area */
+    .cards-area {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .image__wrapper {
+        min-height: 187px;
+    }
+
+    .view-more-btn-div {
+        margin: 30px 0;
+    }
+
+
+
+    /* 
+    ========================
+    quality-area
+    ========================
+    */
+
+    .quality-flex {
+        flex-wrap: wrap;
+        row-gap: 30px;
+        column-gap: 20px;
+        justify-content: center;
+    }
+
+    .quality-item > span {
+        margin-bottom: 15px;
+    }
+
+    .quality-item h4 {
+        font-size: 16px;
+    }
+
+    .quality-item p {
+        font-size: 14px;
+    }
+
+
+
+
+    /* 
+    ========================
+    newsletter-area
+    ========================
+    */
+
+    .newsletter-area {
+        padding: 40px 0;
+    }
+
+    .newsletter-div h2 {
+        font-size: 40px;
+    }
+
+    .newsletter-div p {
+        font-size: 14px;
+        line-height: 22px;
+        margin: 15px 0 20px;
+    }
+
+    .newsletter-div input {
+        font-size: 14px;
+        padding: 14px 18px;
+        margin-bottom: 20px;
+    }
+	
+}
+
+
+
+/*
+==============================
+For - Ipad - Screen
+==============================
+*/
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+
+    .container {
+        max-width: 720px;
+    }
+
+
+    /* 
+    ========================
+    header-area
+    ========================
+    */
+
+    .header-area {
+        margin-top: 10px;
+        padding: 25px 0;
+    }
+
+    .header-flex {
+        display: none;
+    }
+
+
+    /* sm-header */
+    .sm-header {
+        display: block;
+    }
+
+
+
+
+    /* 
+    ========================
+    banner-grid-area
+    ========================
+    */
+
+    .banner-grid-area {
+        padding: 15px 0 30px;
+    }
+
+    .banner__grid {
+        gap: 20px;
+    }
+
+
+
+    /* 
+    ========================
+    logos-area
+    ========================
+    */
+
+    .logos-area {
+        padding: 40px 0 70px;
+    }
+
+    .logos-flex {
+        flex-wrap: wrap;
+        row-gap: 30px;
+        justify-content: center;
+    }
+
+    .logos-flex > a img {
+        max-width: 80%;
+        display: block;
+        margin: 0 auto;
+    }
+
+
+
+
+    /* 
+    ========================
+    new-arrivals-area
+    ========================
+    */
+
+    .arrivals-title h2 {
+        font-size: 40px;
+    }
+
+    .arrivals-title p {
+        margin: 13px auto 35px;
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .arrivals-btn-area {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .arrivals-btn-area button, .btn-shape {
+        font-size: 14px;
+        padding: 14px 20px;
+    }
+
+
+
+    /* cards-area */
+    .cards-area {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .image__wrapper {
+        min-height: 227px;
+        padding: 0 0 12px;
+    }
+
+    .view-more-btn-div {
+        margin: 30px 0;
+    }
+
+
+
+    /* 
+    ========================
+    quality-area
+    ========================
+    */
+
+    .quality-area {
+        padding: 30px 0 45px;
+    }
+
+    .quality-flex {
+        flex-wrap: wrap;
+        row-gap: 30px;
+        column-gap: 20px;
+        justify-content: center;
+    }
+
+    .quality-item > span {
+        margin-bottom: 15px;
+    }
+
+    .quality-item h4 {
+        font-size: 16px;
+    }
+
+    .quality-item p {
+        font-size: 14px;
+    }
+
+
+
+
+    /* 
+    ========================
+    newsletter-area
+    ========================
+    */
+
+    .newsletter-area {
+        padding: 40px 0;
+    }
+
+    .newsletter-div h2 {
+        font-size: 32px;
+    }
+
+    .newsletter-div p {
+        font-size: 14px;
+        line-height: 22px;
+        margin: 15px 0 20px;
+    }
+
+    .newsletter-div input {
+        font-size: 14px;
+        padding: 10px 14px;
+        margin-bottom: 20px;
+    }
+
+
+
+
+    /* 
+    ========================
+    footer-area
+    ========================
+    */
+
+    .footer-area {
+        padding: 30px 0;
+    }
+
+    .footer-list li a {
+        font-size: 14px;
+    }
+
+    .footer-list {
+        gap: 30px;
+    }
+
+
+}
+
+
+
+
+
+
+/*
+=============================
+For - Mobile - Screen
+=============================
+*/
+
+
+@media screen and (max-width: 767px) {
+
+    /* 
+    ========================
+    header-area
+    ========================
+    */
+
+    .header-area {
+        margin-top: 0;
+        padding: 25px 0;
+    }
+
+    .header-flex {
+        display: none;
+    }
+
+
+    /* sm-header */
+    .sm-header {
+        display: block;
+    }
+
+
+
+
+    /* 
+    ========================
+    banner-grid-area
+    ========================
+    */
+
+    .banner-grid-area {
+        padding: 15px 0 30px;
+    }
+
+    .banner__grid {
+        display: block;
+        text-align: center;
+    }
+
+    .grid__item1,
+    .grid__item3 {
+        display: none;
+    }
+
+    .grid__item4 {
+        margin-top: 20px;
+    }
+
+    .grid__item4 img {
+        max-width: 80%;
+        margin: 0 auto;
+        display: block;
+    }
+
+
+    /* 
+    ========================
+    logos-area
+    ========================
+    */
+
+    .logos-area {
+        padding: 20px 0 40px;
+    }
+
+    .logos-flex {
+        flex-wrap: wrap;
+        row-gap: 30px;
+        justify-content: center;
+    }
+
+    .logos-flex > a {
+        width: 50%;
+    }
+
+    .logos-flex > a img {
+        max-width: 80%;
+        display: block;
+        margin: 0 auto;
+    }
+
+
+
+
+    /* 
+    ========================
+    new-arrivals-area
+    ========================
+    */
+
+    .arrivals-title h2 {
+        font-size: 40px;
+    }
+
+    .arrivals-title p {
+        margin: 13px auto 35px;
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .arrivals-btn-area {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .arrivals-btn-area button, .btn-shape {
+        font-size: 14px;
+        padding: 14px 20px;
+    }
+
+
+
+    /* cards-area */
+    .cards-area {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+
+    .image__wrapper {
+        min-height: 180px;
+        padding: 0 0 12px;
+    }
+
+    .view-more-btn-div {
+        margin: 30px 0;
+    }
+
+
+
+    /* 
+    ========================
+    quality-area
+    ========================
+    */
+
+    .quality-area {
+        padding: 30px 0 45px;
+    }
+
+    .quality-flex {
+        flex-wrap: wrap;
+        row-gap: 30px;
+    }
+
+    .quality-flex > div {
+        width: 100%;
+        display: block;
+        text-align: center;
+    }
+
+    .quality-item > span {
+        margin-bottom: 15px;
+    }
+
+    .quality-item h4 {
+        font-size: 16px;
+    }
+
+    .quality-item p {
+        font-size: 14px;
+    }
+
+
+
+
+    /* 
+    ========================
+    newsletter-area
+    ========================
+    */
+
+    .newsletter-area {
+        padding: 40px 0;
+    }
+
+    .newsletter-div h2 {
+        font-size: 32px;
+    }
+
+    .newsletter-image {
+        display: none;
+    }
+
+    .newsletter-div p {
+        font-size: 14px;
+        line-height: 22px;
+        margin: 15px 0 20px;
+    }
+
+    .newsletter-div input {
+        font-size: 14px;
+        padding: 10px 14px;
+        margin-bottom: 20px;
+    }
+
+
+
+
+
+    /* 
+    ========================
+    footer-area
+    ========================
+    */
+
+
+    .footer-area {
+        padding: 30px 0 30px;
+    }
+
+    .footer__flex {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .footer__flex > ul {
+        width: 100%;
+    }
+
+    .footer-list {
+        display: block;
+        text-align: center;
+        padding: 10px 0 0;
+    }
+
+    .footer-list li a {
+        margin-top: 15px;
+    }
+            
+
+    
+}
+
+
+
+
+@media screen and (min-width: 576px) and (max-width: 767px) {
+
+    .container {
+        max-width: 540px;
+    }
+
+
+
+    /* cards-area */
+    .cards-area {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .card-item {
+        padding: 12px 12px 20px;
+    }
+
+    .card-title h4 {
+        font-size: 17px;
+    }
+
+    .card-content > .d-flex > .d-flex img {
+        max-width: 16px;
+    }
+
+    .card-price h3 {
+        font-size: 20px;
+    }
+
+
+
+
+    /* 
+    ========================
+    quality-area
+    ========================
+    */
+
+    .quality-flex > div {
+        width: 50%;
+    }
+    
+
+    
+}
+
+
+@media screen and (max-width: 575px) {
+
+
+}
